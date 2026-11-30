@@ -137,7 +137,9 @@ func addPerson() {
   100000 satır için bir düğme var). Bir süzgeç kutusu ve başlıklarında sıralaması vardır. Bir satır bir `ui.P` de
   olabilir.
 - Bir sütun: `name` (başlığı), `dataTitle` (satırın anahtarı), `width`, `dataType` (`"string"`, `"integer"`...),
-  `sortable`. Değerler metin olarak gösterilir: onları Go'da biçimlendirin (`fmt.Sprintf("%.2f", price)`).
+  `sortable`, `numberFormat` (sütunun sayıları bir biçimde: `ui.P{"style": "currency", "currency": "TRY", "locale": "tr-TR"}`
+  1200'ü "₺1.200,00" gösterir ve yine sayıya göre sıralar). Diğer değerler metin olarak gösterilir: onları Go'da
+  biçimlendirin (`fmt.Sprintf("%.2f", price)`).
 - **`DataTable`** birkaç yüz satıra kadar içindir; sütunları metinlerine göre genişler.
 - `examples/csv-viewer` bir CSV dosyasını bir SmartTable'da açar.
 

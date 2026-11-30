@@ -31,7 +31,7 @@ const CONFIG = {
 
     // *** THE MODULE:
     modulePath: "github.com/bug7a/ozdenui-go",
-    version: "0.2.4",
+    version: "0.2.5",
     goVersion: "1.22",
     githubURL: "https://github.com/bug7a/ozdenui-go", // the repository of the module ("": the GitHub button is hidden)
 

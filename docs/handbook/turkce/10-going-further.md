@@ -237,7 +237,7 @@ program yaklaşık 15 MB'tır. macOS'ta derleme cgo ister (sistemin web görün�
 - Windows'ta pencere ana ekranın ölçeğinde nettir; başka ölçekte ikinci bir ekranda sistem onu gerer.
 - Bir program için tek pencere.
 - Hemen cevap vermesi gereken bir callback bir Go fonksiyonu olamaz, çünkü cevap sonra gelir: bir doğrulayıcı, bir
-  satırın nesnelerini kuran bir fonksiyon (`createItemView`). Bir tablonun değerlerini Go'da biçimlendirin; bir
+  satırın nesnelerini kuran bir fonksiyon (`createItemView`). Bir tablonun değerlerini Go'da biçimlendirin (sayıları: `numberFormat`); bir
   `GraphBox`'ın ya da bir `Stepper`'ın sayıları bir biçim metni alır (8. bölüm).
 - Bir `FilePicker`'a bırakılan dosya yolunu değil adını verir; tıklayarak seçilen dosyanın yolu vardır (6. bölüm).
 - Bir `Tooltip`'in balonu sizin nesnelerinizi değil, bir metin gösterir.
