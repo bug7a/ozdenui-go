@@ -177,6 +177,8 @@ Each is a function of `ozdenui` with its `...Props` type; its state is read from
   `JsonEditor`, the selected row of a `SmartTable` (`table.Measure("selectedItemData")`).
 - The columns of a `SmartTable`: `TitleDataList: []ui.P{{"name": "NAME", "dataTitle": "name", "dataType": "string",
   "width": 160, "sortable": 1}}`; its rows: `ItemDataList` (structs or `ui.P`), later `table.Set("itemDataList", rows)`.
+  Numbers stay numbers in the rows; a column formats them: `"numberFormat": ui.P{"style": "currency", "currency": "USD"}`
+  (a text you formatted, "$1,200.00", sorts as a text).
 - The keys of a `ui.P` go to the page in the order of the alphabet; a struct keeps the order of its fields (a
   `JsonView`, a `JsonEditor` show it).
 - Small helpers: `field.Check()` (shows the warning of a field, true when its text is right), `ui.RadioValue(group)`

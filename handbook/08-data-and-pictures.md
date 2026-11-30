@@ -136,7 +136,9 @@ func addPerson() {
 - **`SmartTable`** makes only the rows that are seen, so a very big list stays fast (`examples/csv-viewer` has a button
   for 100000 rows). It has a filter box and sorting on its titles. A row may also be a `ui.P`.
 - A column: `name` (its title), `dataTitle` (the key of the row), `width`, `dataType` (`"string"`, `"integer"`...),
-  `sortable`. The values are shown as text: format them in Go (`fmt.Sprintf("%.2f", price)`).
+  `sortable`, `numberFormat` (the numbers of the column in a format: `ui.P{"style": "currency", "currency": "USD"}` shows
+  1200 as "$1,200.00", and it still sorts by the number). Other values are shown as text: format them in Go
+  (`fmt.Sprintf("%.2f", price)`).
 - **`DataTable`** is for up to a few hundred rows; its columns fit their texts.
 - `examples/csv-viewer` opens a CSV file in a SmartTable.
 

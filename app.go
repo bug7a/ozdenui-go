@@ -37,7 +37,7 @@ import (
 )
 
 // Version is the version of the module.
-const Version = "0.2.4"
+const Version = "0.2.5"
 
 const (
 	readyTimeout    = 15 * time.Second
