@@ -23,7 +23,7 @@ const CONFIG = {
     // *** BRAND:
     familySelf: "go", // this site in the strip of the family (js/sections/family.js)
     brandName: "OzdenUI",
-    logoFile: "assets/ozdenui-go-dark.svg", // the logo of OzdenUI FOR GO (342 x 132), its version for the dark bar
+    logoFile: "assets/ozdenui-go-dark.svg", // the logo of OzdenUI FOR GO (375 x 130), its version for the dark bar
 
     // *** PATHS: (relative to this page)
     rootPath: "./",

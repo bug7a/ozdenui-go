@@ -167,10 +167,10 @@ SITE.icon = function (name, color, size = 18, strokeWidth = 2) {
 
 };
 
-// ICON: The logo of OzdenUI FOR GO (342 x 132: the branch, the wordmark and FOR GO)
+// ICON: The logo of OzdenUI FOR GO (375 x 130: the blue tweedia, the wordmark and FOR GO)
 SITE.logo = function (height = 26) {
 
-    Icon({ width: Math.round(height * 342 / 132), height: height, color: "transparent" });
+    Icon({ width: Math.round(height * 375 / 130), height: height, color: "transparent" });
     that.load(CONFIG.logoFile);
     that.elem.title = CONFIG.brandName;
     that.elem.style.flexShrink = "0";

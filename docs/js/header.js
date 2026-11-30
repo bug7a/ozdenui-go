@@ -24,9 +24,8 @@ SPDX-License-Identifier: Apache-2.0
 
 "use strict";
 
-const LOGO_HEIGHT = 76;             // px: the logo in the bar (68 px high): the branch is a little taller than the bar
-const LOGO_HEIGHT_MOBILE = 62;      // (a 60 px bar)
-const LOGO_WORDS_MIDDLE = 59 / 132; // the middle of "OzdenUI" in the drawing, from its top (measured)
+const LOGO_HEIGHT = 68;             // px: the logo (its 130 high frame) as high as the bar
+const LOGO_HEIGHT_MOBILE = 60;
 
 // Default values:
 const SiteHeaderDefaults = {
@@ -146,13 +145,12 @@ const SiteHeader = function (params = {}) {
         that.clipContent = 0;
 
             // GROUP: Logo
-            // WHY larger than the bar: the words of the logo were small; they stand beside the links (a little lower than
-            //     the middle of the drawing), and the branch goes a little out of the bar
+            // WHY as high as the bar and not moved up to the links: the flower is at the top of the drawing, and the top of
+            //     the window would cut it
             const logoHeight = L.mobile ? LOGO_HEIGHT_MOBILE : LOGO_HEIGHT;
             const brand = HGroup({ width: "auto", height: "auto", align: "left center", gap: 10 });
             brand.elem.style.cursor = "pointer";
             brand.elem.style.flexShrink = "0";
-            brand.elem.style.transform = "translateY(" + Math.round(logoHeight * (0.5 - LOGO_WORDS_MIDDLE)) + "px)";
 
                 SITE.logo(logoHeight);
 
