@@ -141,7 +141,16 @@ go func() {
 
 ## Components
 
-Each is a function of `ozdenui` with its `...Props` type; its state is read from the program (`field.Text()`,
+**A component for a control, plain objects for the view.** A control with behavior that is hard to get right (a
+field, a choice, a dialog, tabs, a table, a list with selection and keys, a picker, a page that scrolls) is a
+component: its keys, focus and states are done and tested. The rest (the layout, cards, headers, texts, pictures, a
+view of the program's own, things repeated many times) is made of the plain objects and the groups (`ui.Box`,
+`ui.Label`, `ui.Icon`, `ui.VGroup`, `ui.HGroup`): they are lighter and take any look. A component that needs many
+style keys to look as you want is the wrong piece: make that part of plain objects. A plain object that can be
+pressed gets `OnClick` and a look that says so (an edge, a color); a button that must work with the keys and has
+states (disabled, waiting) stays a `SmartButton`.
+
+Each component is a function of `ozdenui` with its `...Props` type; its state is read from the program (`field.Text()`,
 `selectBox.Value()`, `box.Checked()`, `obj.Get("selectedKeys")`: the function's doc names them).
 
 | For | Functions |
