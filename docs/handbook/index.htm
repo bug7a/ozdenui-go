@@ -16,15 +16,14 @@
 
     <!-- LANGUAGES: The same page in English (https://bug7a.github.io/ozdenui-go/handbook/) and in Turkish (?lang=tr).
          canonical is added by js/site.js: it is different for each language. -->
-    <link rel="canonical" href="https://bug7a.github.io/ozdenui-go/handbook/">
     <link rel="alternate" hreflang="en" href="https://bug7a.github.io/ozdenui-go/handbook/">
     <link rel="alternate" hreflang="tr" href="https://bug7a.github.io/ozdenui-go/handbook/?lang=tr">
     <link rel="alternate" hreflang="x-default" href="https://bug7a.github.io/ozdenui-go/handbook/">
 
     <!-- SEO: The page has two languages at the same address: ?lang=tr / ?lang=en (js/site.js, the default one has no ?lang).
          The published address is CONFIG.siteURL (js/config.js): js/site.js sets canonical, hreflang, og:url and og:image
-         with it. The address is also written below (canonical, hreflang, og:url, og:image): link previews do not run
-         JavaScript.
+         with it. The address is also written below (hreflang, og:url, og:image): link previews do not run JavaScript.
+         No canonical here: every ?lang address gets this same HTML, so it would send the Turkish page to the English one.
          The <noscript> part and the JSON-LD are made from js/config.js (the chapters) and the titles of the chapters: keep
          them the same when they change. -->
 
